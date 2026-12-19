@@ -1,0 +1,10 @@
+[Unit]
+Description=Expose the Oxygen Pro Editor MIDI port under Windows names for the M-Audio Preset Editor in Wine
+
+[Service]
+ExecStart=%h/.local/bin/oxygen-bridge
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target
